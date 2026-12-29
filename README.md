@@ -1,14 +1,17 @@
 # Whisperwild 🌙
 
-Original browser forest adventure prototype.
+Original browser-based magical forest adventure.
 
-## Version 0.3
-Lumi character with walking bounce and facing direction, forest paths, obstacles, collision detection, keyboard and touch controls.
+## Version 0.4: Lumi’s Makeover
+- Fluffy-tailed forest spirit with ears, paws and body
+- Animated walking paws, tail sway, gentle idle motion
+- Floating magical fireflies
+- Preserved keyboard/touch movement and obstacle collisions
 
 ## Play
-Open `index.html` in your browser.
+Open `index.html` in a browser. No dependencies.
 
-## Next
-Patrolling enemy, collectibles, forest art upgrades.
+## Roadmap
+Next: patrolling enemy; then magical collectibles and richer forest art.
 
-Built with HTML, CSS and JavaScript with Microsoft Copilot assistance.
+Made with HTML, CSS and JavaScript with Microsoft Copilot assistance.

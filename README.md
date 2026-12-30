@@ -1,18 +1,7 @@
-# Whisperwild 🌙
+# Whisperwild 0.5.1 🌙
 
-A browser-based magical forest stealth adventure prototype.
+Bug-fix release: safe Shade patrol route, warning before chase, slower Shade, contact-only capture, and more varied forest trees and faceted rocks.
 
-## Version 0.5: The Shade Awakens
-- Lumi: animated forest-spirit character
-- The Shade: patrols, detects nearby Lumi, chases, and resets Lumi on capture
-- Forest art: layered canopies, tree trunks, irregular rocks, plants, flowers and fireflies
-- Obstacles, keyboard controls and mobile touch controls
+Play: open `index.html` in a browser. Controls: WASD, arrow keys, or touch buttons.
 
-## Play
-Open `index.html` in a modern browser. No dependencies.
-
-## Next
-Test patrol and chase behavior, improve enemy navigation, add collectibles and missions.
-
-## Credits
-Original prototype developed with Microsoft Copilot assistance. Inspired by top-down stealth games; not affiliated with Nutjitsu or NinjaBee.
+Built with HTML, CSS and JavaScript with Microsoft Copilot assistance.
